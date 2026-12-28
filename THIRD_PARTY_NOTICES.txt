@@ -1,0 +1,66 @@
+============================================================
+  TOP.SARAWUT Karaoke — Third-Party Software Notices
+============================================================
+
+โปรแกรมนี้สร้างขึ้นโดยใช้งานไลบรารีและเครื่องมือโอเพนซอร์สต่อไปนี้
+ขอขอบคุณผู้พัฒนาทุกท่านที่แบ่งปันผลงานสู่ชุมชน
+
+------------------------------------------------------------
+  ไลบรารีที่ใช้งานในโปรแกรม
+------------------------------------------------------------
+
+1. CustomTkinter
+   • License : MIT License
+   • URL     : https://github.com/TomSchimansky/CustomTkinter
+
+2. Pillow (Python Imaging Library Fork)
+   • License : MIT-CMU (HPND) License
+   • URL     : https://github.com/python-pillow/Pillow
+
+3. Requests
+   • License : Apache License 2.0
+   • URL     : https://github.com/psf/requests
+
+4. yt-dlp
+   • License : The Unlicense (Public Domain)
+   • URL     : https://github.com/yt-dlp/yt-dlp
+
+5. python-mpv (Python bindings for libmpv)
+   • License : GNU General Public License v2+ / LGPL v2.1+ (dual)
+   • URL     : https://github.com/jaseg/python-mpv
+
+6. qrcode
+   • License : BSD License
+   • URL     : https://github.com/lincolnloop/python-qrcode
+
+7. PyInstaller (Build tool)
+   • License : GNU GPL v2 (with bootloader exception)
+   • URL     : https://github.com/pyinstaller/pyinstaller
+
+------------------------------------------------------------
+  ไลบรารีที่รวมมากับโปรแกรม (Bundled)
+------------------------------------------------------------
+
+• libmpv-2.dll (mpv media player, build: shinchiro/mpv-winbuild-cmake)
+  • License : GNU GPL v2+ (build นี้รวม FFmpeg และ Rubber Band แบบ GPL)
+  • URL     : https://mpv.io/  |  https://github.com/shinchiro/mpv-winbuild-cmake
+  • Source  : https://github.com/mpv-player/mpv
+  • ประกอบด้วย FFmpeg (https://ffmpeg.org/) และ
+    Rubber Band Library (https://breakfastquay.com/rubberband/)
+
+------------------------------------------------------------
+  เครื่องหมายการค้า (Trademarks)
+------------------------------------------------------------
+
+• YouTube และ Google เป็นเครื่องหมายการค้าของ Google LLC
+• TOP.SARAWUT Karaoke เป็นโปรแกรมอิสระ ไม่ใช่ผลิตภัณฑ์ของ
+  YouTube หรือ Google และไม่มีส่วนเกี่ยวข้องหรือได้รับการรับรองใด ๆ
+
+------------------------------------------------------------
+  หมายเหตุเรื่องการใช้งาน
+------------------------------------------------------------
+
+• โปรแกรมนี้แจกฟรีเพื่อการศึกษาและการร้องเล่นส่วนตัวเท่านั้น
+• ไม่ได้จัดเก็บ คัดลอก หรือแจกจ่ายไฟล์เพลงหรือวิดีโอที่มีลิขสิทธิ์
+• ห้ามนำไปใช้ในเชิงพาณิชย์ ร้านอาหาร หรือสถานประกอบการ
+  โดยไม่ได้รับอนุญาตจากเจ้าของลิขสิทธิ์

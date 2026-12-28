@@ -1,0 +1,20 @@
+# Build artifacts
+build/
+dist/
+__pycache__/
+*.py[cod]
+*.spec.bak
+
+# Runtime user data
+karaoke_queue.json
+app_settings.json
+song_library.json
+
+# Large bundled binary (download via shinchiro/mpv-winbuild-cmake releases)
+mpv/libmpv-2.dll
+
+# IDE / OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
